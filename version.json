@@ -1,0 +1,16 @@
+{
+ "lite": {
+  "versionCode": 9,
+  "versionName": "1.4 Lite",
+  "minVersionCode": 0,
+  "url": "https://raw.githubusercontent.com/bruno-telsa/mibolsillo/main/apk/MiBolsillo-1.4-Lite.apk",
+  "notas": "Actualizaciones automáticas: la app te avisa cuando hay una versión nueva y la instala con un toque."
+ },
+ "completa": {
+  "versionCode": 10,
+  "versionName": "1.4",
+  "minVersionCode": 0,
+  "url": "https://raw.githubusercontent.com/bruno-telsa/mibolsillo/main/apk/MiBolsillo-1.4.apk",
+  "notas": "Actualizaciones automáticas: la app te avisa cuando hay una versión nueva y la instala con un toque."
+ }
+}
