@@ -1,16 +1,16 @@
 {
  "lite": {
-  "versionCode": 17,
-  "versionName": "1.8 Lite",
+  "versionCode": 19,
+  "versionName": "2.1 Lite",
   "minVersionCode": 0,
-  "url": "https://raw.githubusercontent.com/bruno-telsa/mibolsillo/main/apk/MiBolsillo-1.8-Lite.apk",
-  "notas": "Notificaciones: cada vez que la app registra automáticamente un gasto o un ingreso, te avisa con una notificación (puedes apagarlo en Ajustes > Registro automático)."
+  "url": "https://raw.githubusercontent.com/bruno-telsa/mibolsillo/main/apk/MiBolsillo-2.1-Lite.apk",
+  "notas": "Corrige las compras aprobadas con Yape que se leían como ingresos. Nuevo: bloqueo con huella o PIN, recordatorios de pagos, ingresos fijos, copia automática en Google Drive, revisión de correos en segundo plano, metas de ahorro, deudas y préstamos, consumos en dólares y búsqueda en todos los meses."
  },
  "completa": {
-  "versionCode": 18,
-  "versionName": "1.8",
+  "versionCode": 20,
+  "versionName": "2.1",
   "minVersionCode": 0,
-  "url": "https://raw.githubusercontent.com/bruno-telsa/mibolsillo/main/apk/MiBolsillo-1.8.apk",
-  "notas": "Notificaciones: cada vez que la app registra automáticamente un gasto o un ingreso, te avisa con una notificación (puedes apagarlo en Ajustes > Registro automático)."
+  "url": "https://raw.githubusercontent.com/bruno-telsa/mibolsillo/main/apk/MiBolsillo-2.1.apk",
+  "notas": "Corrige las compras aprobadas con Yape que se leían como ingresos. Nuevo: bloqueo con huella o PIN, recordatorios de pagos, ingresos fijos, copia automática en Google Drive, revisión de correos en segundo plano, metas de ahorro, deudas y préstamos, consumos en dólares y búsqueda en todos los meses."
  }
 }
