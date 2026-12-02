@@ -1,16 +1,16 @@
 {
  "lite": {
-  "versionCode": 13,
-  "versionName": "1.6 Lite",
+  "versionCode": 15,
+  "versionName": "1.7 Lite",
   "minVersionCode": 0,
-  "url": "https://raw.githubusercontent.com/bruno-telsa/mibolsillo/main/apk/MiBolsillo-1.6-Lite.apk",
-  "notas": "Pagos fijos: al tocar Pagar eliges si es en efectivo, transferencia o depósito, billetera o tarjeta de crédito. Con tarjeta eliges las cuotas y cada una se cuenta como gasto en los meses siguientes."
+  "url": "https://raw.githubusercontent.com/bruno-telsa/mibolsillo/main/apk/MiBolsillo-1.7-Lite.apk",
+  "notas": "Nuevo: conecta tu cuenta de Google (en Ajustes > Registro automático) y la app leerá los correos de tus bancos y Yape para anotar tus gastos e ingresos. Funciona también en la versión Lite."
  },
  "completa": {
-  "versionCode": 14,
-  "versionName": "1.6",
+  "versionCode": 16,
+  "versionName": "1.7",
   "minVersionCode": 0,
-  "url": "https://raw.githubusercontent.com/bruno-telsa/mibolsillo/main/apk/MiBolsillo-1.6.apk",
-  "notas": "Pagos fijos: al tocar Pagar eliges si es en efectivo, transferencia o depósito, billetera o tarjeta de crédito. Con tarjeta eliges las cuotas y cada una se cuenta como gasto en los meses siguientes."
+  "url": "https://raw.githubusercontent.com/bruno-telsa/mibolsillo/main/apk/MiBolsillo-1.7.apk",
+  "notas": "Nuevo: conecta tu cuenta de Google (en Ajustes > Registro automático) y la app leerá los correos de tus bancos y Yape para anotar tus gastos e ingresos. Funciona también en la versión Lite."
  }
 }
