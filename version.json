@@ -1,16 +1,16 @@
 {
  "lite": {
-  "versionCode": 15,
-  "versionName": "1.7 Lite",
+  "versionCode": 17,
+  "versionName": "1.8 Lite",
   "minVersionCode": 0,
-  "url": "https://raw.githubusercontent.com/bruno-telsa/mibolsillo/main/apk/MiBolsillo-1.7-Lite.apk",
-  "notas": "Nuevo: conecta tu cuenta de Google (en Ajustes > Registro automático) y la app leerá los correos de tus bancos y Yape para anotar tus gastos e ingresos. Funciona también en la versión Lite."
+  "url": "https://raw.githubusercontent.com/bruno-telsa/mibolsillo/main/apk/MiBolsillo-1.8-Lite.apk",
+  "notas": "Notificaciones: cada vez que la app registra automáticamente un gasto o un ingreso, te avisa con una notificación (puedes apagarlo en Ajustes > Registro automático)."
  },
  "completa": {
-  "versionCode": 16,
-  "versionName": "1.7",
+  "versionCode": 18,
+  "versionName": "1.8",
   "minVersionCode": 0,
-  "url": "https://raw.githubusercontent.com/bruno-telsa/mibolsillo/main/apk/MiBolsillo-1.7.apk",
-  "notas": "Nuevo: conecta tu cuenta de Google (en Ajustes > Registro automático) y la app leerá los correos de tus bancos y Yape para anotar tus gastos e ingresos. Funciona también en la versión Lite."
+  "url": "https://raw.githubusercontent.com/bruno-telsa/mibolsillo/main/apk/MiBolsillo-1.8.apk",
+  "notas": "Notificaciones: cada vez que la app registra automáticamente un gasto o un ingreso, te avisa con una notificación (puedes apagarlo en Ajustes > Registro automático)."
  }
 }
