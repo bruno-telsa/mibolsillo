@@ -1,16 +1,16 @@
 {
  "lite": {
-  "versionCode": 9,
-  "versionName": "1.4 Lite",
+  "versionCode": 11,
+  "versionName": "1.5 Lite",
   "minVersionCode": 0,
-  "url": "https://raw.githubusercontent.com/bruno-telsa/mibolsillo/main/apk/MiBolsillo-1.4-Lite.apk",
-  "notas": "Actualizaciones automáticas: la app te avisa cuando hay una versión nueva y la instala con un toque."
+  "url": "https://raw.githubusercontent.com/bruno-telsa/mibolsillo/main/apk/MiBolsillo-1.5-Lite.apk",
+  "notas": "Registro automático de gastos: la versión completa lee los avisos de Yape, BCP, Interbank, BBVA, Scotiabank, Falabella y tu correo, anota tus consumos y los clasifica (botica → medicina, licorería → bebidas, etc.). Nuevas categorías: Consumos y Bebidas y licores."
  },
  "completa": {
-  "versionCode": 10,
-  "versionName": "1.4",
+  "versionCode": 12,
+  "versionName": "1.5",
   "minVersionCode": 0,
-  "url": "https://raw.githubusercontent.com/bruno-telsa/mibolsillo/main/apk/MiBolsillo-1.4.apk",
-  "notas": "Actualizaciones automáticas: la app te avisa cuando hay una versión nueva y la instala con un toque."
+  "url": "https://raw.githubusercontent.com/bruno-telsa/mibolsillo/main/apk/MiBolsillo-1.5.apk",
+  "notas": "Registro automático de gastos: la versión completa lee los avisos de Yape, BCP, Interbank, BBVA, Scotiabank, Falabella y tu correo, anota tus consumos y los clasifica (botica → medicina, licorería → bebidas, etc.). Nuevas categorías: Consumos y Bebidas y licores."
  }
 }
