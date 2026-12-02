@@ -1,16 +1,16 @@
 {
  "lite": {
-  "versionCode": 11,
-  "versionName": "1.5 Lite",
+  "versionCode": 13,
+  "versionName": "1.6 Lite",
   "minVersionCode": 0,
-  "url": "https://raw.githubusercontent.com/bruno-telsa/mibolsillo/main/apk/MiBolsillo-1.5-Lite.apk",
-  "notas": "Registro automático de gastos: la versión completa lee los avisos de Yape, BCP, Interbank, BBVA, Scotiabank, Falabella y tu correo, anota tus consumos y los clasifica (botica → medicina, licorería → bebidas, etc.). Nuevas categorías: Consumos y Bebidas y licores."
+  "url": "https://raw.githubusercontent.com/bruno-telsa/mibolsillo/main/apk/MiBolsillo-1.6-Lite.apk",
+  "notas": "Pagos fijos: al tocar Pagar eliges si es en efectivo, transferencia o depósito, billetera o tarjeta de crédito. Con tarjeta eliges las cuotas y cada una se cuenta como gasto en los meses siguientes."
  },
  "completa": {
-  "versionCode": 12,
-  "versionName": "1.5",
+  "versionCode": 14,
+  "versionName": "1.6",
   "minVersionCode": 0,
-  "url": "https://raw.githubusercontent.com/bruno-telsa/mibolsillo/main/apk/MiBolsillo-1.5.apk",
-  "notas": "Registro automático de gastos: la versión completa lee los avisos de Yape, BCP, Interbank, BBVA, Scotiabank, Falabella y tu correo, anota tus consumos y los clasifica (botica → medicina, licorería → bebidas, etc.). Nuevas categorías: Consumos y Bebidas y licores."
+  "url": "https://raw.githubusercontent.com/bruno-telsa/mibolsillo/main/apk/MiBolsillo-1.6.apk",
+  "notas": "Pagos fijos: al tocar Pagar eliges si es en efectivo, transferencia o depósito, billetera o tarjeta de crédito. Con tarjeta eliges las cuotas y cada una se cuenta como gasto en los meses siguientes."
  }
 }
