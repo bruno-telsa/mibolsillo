@@ -1,16 +1,16 @@
 {
  "lite": {
-  "versionCode": 19,
-  "versionName": "2.1 Lite",
+  "versionCode": 21,
+  "versionName": "2.2 Lite",
   "minVersionCode": 0,
-  "url": "https://raw.githubusercontent.com/bruno-telsa/mibolsillo/main/apk/MiBolsillo-2.1-Lite.apk",
-  "notas": "Corrige las compras aprobadas con Yape que se leían como ingresos. Nuevo: bloqueo con huella o PIN, recordatorios de pagos, ingresos fijos, copia automática en Google Drive, revisión de correos en segundo plano, metas de ahorro, deudas y préstamos, consumos en dólares y búsqueda en todos los meses."
+  "url": "https://raw.githubusercontent.com/bruno-telsa/mibolsillo/main/apk/MiBolsillo-2.2-Lite.apk",
+  "notas": "Pagos con el celular (NFC): ahora se registran como débito o en tu tarjeta de crédito, según lo que elijas en Ajustes o por los últimos 4 dígitos de la tarjeta. Si el banco aclara el tipo de tarjeta, la app lo corrige sola."
  },
  "completa": {
-  "versionCode": 20,
-  "versionName": "2.1",
+  "versionCode": 22,
+  "versionName": "2.2",
   "minVersionCode": 0,
-  "url": "https://raw.githubusercontent.com/bruno-telsa/mibolsillo/main/apk/MiBolsillo-2.1.apk",
-  "notas": "Corrige las compras aprobadas con Yape que se leían como ingresos. Nuevo: bloqueo con huella o PIN, recordatorios de pagos, ingresos fijos, copia automática en Google Drive, revisión de correos en segundo plano, metas de ahorro, deudas y préstamos, consumos en dólares y búsqueda en todos los meses."
+  "url": "https://raw.githubusercontent.com/bruno-telsa/mibolsillo/main/apk/MiBolsillo-2.2.apk",
+  "notas": "Pagos con el celular (NFC): ahora se registran como débito o en tu tarjeta de crédito, según lo que elijas en Ajustes o por los últimos 4 dígitos de la tarjeta. Si el banco aclara el tipo de tarjeta, la app lo corrige sola."
  }
 }
